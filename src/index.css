@@ -1,0 +1,128 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+@custom-variant navy (&:where(.theme-navy, .theme-navy *));
+
+@layer base {
+  :root {
+    --font-display: "Fraunces", Georgia, serif;
+    --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+    --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+    --solaia-canvas: #F4F8FB;
+    --solaia-surface: #FFFFFF;
+    --solaia-espresso: #0B2239;
+    --solaia-forest: #0F6B46;
+    --solaia-chart-primary: #0F6B46;
+    --solaia-chart-secondary: #1D4ED8;
+  }
+
+  html {
+    font-family: var(--font-sans);
+    background-color: #F4F8FB;
+    color: #0B2239;
+    color-scheme: light;
+  }
+
+  html.dark {
+    background-color: #07111E;
+    color: #F2F7FC;
+    color-scheme: dark;
+    --solaia-chart-primary: #7CC6A5;
+    --solaia-chart-secondary: #60A5FA;
+  }
+
+  html.theme-navy {
+    background-color: #F3F6FA;
+    color: #091D3E;
+    color-scheme: light;
+    --solaia-canvas: #F3F6FA;
+    --solaia-surface: #FFFFFF;
+    --solaia-espresso: #091D3E;
+    --solaia-forest: #0F356B;
+    --solaia-chart-primary: #0F356B;
+    --solaia-chart-secondary: #0F6B46;
+  }
+
+  h1, h2, .font-display {
+    font-family: var(--font-display);
+    font-optical-sizing: auto;
+  }
+
+  .font-mono-num {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: 2px solid #0F6B46;
+    outline-offset: 2px;
+  }
+
+  html.dark button:focus-visible,
+  html.dark a:focus-visible,
+  html.dark input:focus-visible,
+  html.dark select:focus-visible,
+  html.dark textarea:focus-visible {
+    outline-color: #7CC6A5;
+  }
+
+  html.theme-navy button:focus-visible,
+  html.theme-navy a:focus-visible,
+  html.theme-navy input:focus-visible,
+  html.theme-navy select:focus-visible,
+  html.theme-navy textarea:focus-visible {
+    outline-color: #0F356B;
+  }
+}
+
+.solaia-card {
+  background-color: #FFFFFF;
+  border: 1px solid #D5E2EE;
+  box-shadow: 0 1px 2px rgba(10, 37, 64, 0.04), 0 10px 26px -14px rgba(10, 37, 64, 0.09);
+}
+
+html.dark .solaia-card {
+  background-color: #0D1B2E;
+  border-color: #1C3452;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 10px 26px -14px rgba(0, 0, 0, 0.5);
+}
+
+html.theme-navy .solaia-card {
+  background-color: #FFFFFF;
+  border: 1px solid #B7C9E0;
+  box-shadow: 0 1px 2px rgba(9, 29, 62, 0.05), 0 10px 26px -14px rgba(9, 29, 62, 0.12);
+}
+
+.solaia-hero-atelier {
+  background: linear-gradient(135deg, #0D563B 0%, #0E4B56 48%, #0A2540 100%);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow: 0 14px 36px -16px rgba(10, 37, 64, 0.42);
+}
+
+html.dark .solaia-hero-atelier {
+  background: linear-gradient(135deg, #0B3F2C 0%, #0D3A49 48%, #081A30 100%);
+  border-color: #1F4E4B;
+  box-shadow: 0 14px 36px -16px rgba(0, 0, 0, 0.65);
+}
+
+html.theme-navy .solaia-hero-atelier {
+  background: linear-gradient(135deg, #071936 0%, #0D2D5E 52%, #0F5447 100%);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  box-shadow: 0 14px 36px -16px rgba(9, 29, 62, 0.42);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

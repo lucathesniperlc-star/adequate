@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Solaia — Integrated Skin, Hair &amp; Routine Care</title>
+    <meta
+      name="description"
+      content="Connect your skin and hair intake, personalized routine, progress timeline, products, coach support, and community in one calm workspace."
+    />
+    <meta property="og:title" content="Solaia — Integrated Skin, Hair &amp; Routine Care" />
+    <meta
+      property="og:description"
+      content="Connect your skin and hair intake, personalized routine, progress timeline, products, coach support, and community in one calm workspace."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('solaia-theme');
+          var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          if (saved === 'dark' || (!saved && prefersDark)) {
+            document.documentElement.classList.add('dark');
+          } else if (saved === 'navy') {
+            document.documentElement.classList.add('theme-navy');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-[#F4F8FB] dark:bg-[#07111E] navy:bg-[#F3F6FA] text-[#0B2239] dark:text-[#F2F7FC] navy:text-[#091D3E] antialiased selection:bg-[#0F6B46]/15 selection:text-[#0F6B46] dark:selection:bg-[#7CC6A5]/25 dark:selection:text-[#F2F7FC] navy:selection:bg-[#0F356B]/15 navy:selection:text-[#0F356B]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

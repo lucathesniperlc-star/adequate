@@ -1,0 +1,875 @@
+﻿Build one responsive web application with a shared account, AI engine, community, commerce, expert marketplace, and admin console. Every vertical—health, beauty, pets, plants, home, career, finance, and B2B—becomes a configurable module inside the same platform, rather than a separate app. A production SaaS web app should include unified authentication, multi-tenant workspaces, role-based access, onboarding, subscriptions, billing, 
+notifications, analytics, admin controls, and secure APIs. Product Vision
+[1] [2] [3] [4] 
+One web app for your whole life: health, beauty, home, pets, plants, money, career, and business. 
+The user creates one profile, completes a domain-specific intake, receives a personalized plan, tracks progress, chats with AI or an expert, joins a community, buys products or services, and renews or expands into another journey. 
+Sign up 
+↓ 
+Choose a life goal 
+↓ 
+Complete domain intake 
+↓ 
+Receive root-cause profile 
+↓ 
+Get personalized protocol 
+↓ 
+Complete daily actions 
+↓ 
+Track photos, symptoms, wearables, or metrics 
+↓ 
+AI insights + coach or expert review 
+↓ 
+Adjust plan 
+↓ 
+See measurable progress 
+↓ 
+Renew, refill, refer, or start another journey 
+Core Web App Structure 
+Layer 
+	Purpose
+	Marketing site 
+	Landing pages, SEO, pricing, expert profiles, success stories, blog
+	Authenticated app 
+	Dashboard, journeys, tracking, AI chat, community, commerce
+	Expert portal 
+	Client cases, protocols, consultations, notes, escalation
+	Admin console 
+	Users, content, orders, experts, moderation, analytics, compliance
+	Partner portal 
+	Clinics, labs, pharmacies, nurseries, vets, insurers, B2B partners
+	Mobile-responsive PWA 
+	Same web app optimized for mobile, offline caching, push notifications
+	
+
+
+
+Universal User Roles 
+Role 
+	Access
+	User / Member 
+	Personal dashboard, journeys, tracking, AI chat, community, commerce
+	Family member / caregiver 
+	Shared profiles, reminders, records, and permissions granted by owner
+	Coach 
+	Assigned users, protocols, chat, progress dashboard
+	Dietitian / nutritionist 
+	Nutrition plans, food logs, labs, consultations
+	Clinician 
+	Clinical records, assessments, prescriptions where permitted, escalation
+	Veterinarian 
+	Pet cases, medical records, tele-vet consultations
+	Horticulturist / plant expert 
+	Plant cases, photo reviews, care plans
+	Career / finance / business expert 
+	Client cases, advisory sessions, documents
+	Partner / clinic 
+	Appointments, orders, patient/client records, service delivery
+	Content creator 
+	Posts, videos, courses, live sessions, affiliate links
+	Moderator 
+	Content review, reports, user actions, escalation queue
+	Platform admin 
+	Users, tenants, subscriptions, feature flags, analytics, compliance
+	Super admin 
+	Full platform configuration, roles, integrations, and audit access
+	
+
+
+
+Role-based access control should be enforced at the workspace and resource level, with 
+separate permissions for owners, admins, members, and external collaborators. Web App Information Architecture
+Home 
+├── Today 
+├── My Journeys 
+├── Health 
+├── Beauty & Personal Care 
+├── Food, Nutrition & Fitness 
+├── Home, Environment & Lifestyle 
+├── Pets & Plants 
+[5] [6] [7] 
+├── Finance, Career & Learning 
+├── Business 
+├── Community 
+├── Experts 
+├── Shop 
+├── Messages 
+├── Notifications 
+├── Profile & Settings 
+└── Help & Support 
+1. Marketing Website 
+Page / Feature 
+	Details
+	Home page 
+	Value proposition, personalized-care promise, expert credibility, app preview
+	Journey pages 
+	Separate landing pages for acne, PCOS, sleep, gut health, pets, plants, career, finance
+	Expert directory 
+	Verified doctors, dietitians, therapists, vets, horticulturists, coaches, tax advisors
+	Success stories 
+	Before/after stories, testimonials, community highlights
+	Pricing 
+	Free, Plus, Pro, Family, Business, and enterprise plans
+	Blog / resource hub 
+	SEO articles, guides, expert Q&As, condition explainers
+	Trust center 
+	Privacy, security, clinical safety, data rights, terms, refund policy
+	Referral landing page 
+	Referral-code entry, reward explanation, sign-up flow
+	Partner landing page 
+	Clinic, lab, pharmacy, insurer, employer, and B2B partner onboarding
+	Contact / support 
+	FAQs, support ticket, emergency resources, contact options
+	
+
+
+
+2. Authentication and Onboarding
+Feature 
+	Details
+	Sign-up 
+	Email, phone OTP, Google, Apple, and social login
+	Login 
+	Passwordless OTP, password, biometric login on supported devices
+	Multi-factor 
+authentication
+	Email, SMS, authenticator app, and recovery codes
+	Account recovery 
+	Email/phone recovery, security questions optional
+	Profile creation 
+	Name, photo, date of birth, location, language, preferences
+	Household profile 
+	Partner, children, parents, caregivers, pets, plants
+	Goal selection
+	Health, beauty, fitness, sleep, mental wellness, fertility, pets, plants, career, finance, business
+	Domain selection 
+	User selects one or more journeys to activate
+	Consent management 
+	Health data, photos, AI analysis, marketing, community sharing, partner sharing
+	Privacy mode 
+	Discreet app name, hidden notifications, pseudonymous profile, app lock
+	
+
+
+
+Feature 
+	Details
+	Onboarding checklist 
+	Complete profile, connect wearable, take first photo, set reminder, invite family
+	Personalized home setup 
+	AI recommends relevant journeys based on intake and goals
+	
+
+
+
+3. Universal Dashboard 
+Feature 
+	Details
+	Today view 
+	Daily actions, reminders, appointments, streaks, and urgent alerts
+	Wellbeing score 
+	Composite score based on active journeys
+	Journey cards 
+	Active journeys with progress, next action, and expert status
+	Progress timeline 
+	Photos, symptoms, labs, wearable data, habits, and milestones
+	AI daily insight 
+	Personalized explanation of trends and recommended next step
+	Upcoming appointments 
+	Consultations, lab tests, vaccination reminders, renewals
+	Streaks and rewards 
+	Check-in streak, habit completion, referral rewards
+	Quick actions 
+	Log meal, take photo, record mood, log pain, water plant, book consultation
+	Notifications center 
+	Reminders, expert messages, community activity, order updates
+	Emergency help 
+	Crisis resources, emergency contacts, urgent-care guidance
+	
+
+
+
+4. Universal Journey Engine
+Every journey follows the same five-part engine: 
+Intake → Root-cause profile → Personalized protocol → Human + AI support → Outcome lo 
+Feature 
+	Details
+	Journey library 
+	Acne, PCOS, sleep, gut, weight, pain, fertility, pets, plants, career, finance
+	Intake builder 
+	Admin-configurable questionnaires, logic branches, and conditional questions
+	Photo/video intake 
+	Guided capture, quality check, multi-photo upload, consent
+	Wearable integration 
+	Apple Health, Google Fit, Fitbit, Oura, Whoop, Garmin, and Bluetooth devices
+	Lab/document upload 
+	PDF, image, CSV, and DICOM-style document uploads where applicable
+	Root-cause profile engine 
+	Rule-based and AI-assisted profiles with confidence scores
+	Risk scoring 
+	Low, moderate, high, and urgent-risk classification
+	Personalized protocol 
+	Products, services, habits, diet, exercise, medication, and expert guidance
+	Protocol timeline 
+	Daily, weekly, monthly, and milestone-based plan
+	Product recommendations 
+	Contextual product, service, test, and refill recommendations
+	Expert-review trigger 
+	Flags cases for coach, dietitian, clinician, vet, or specialist review
+	
+
+
+
+Feature 
+	Details
+	Plan adjustment 
+	AI or expert modifies plan based on progress and adherence
+	Outcome tracking 
+	Baseline, current score, goal, trend, and before/after comparison
+	Journey archive 
+	Past plans, progress history, and completed journeys
+	
+
+
+
+5. Health & Wellness Modules 
+Skin, Hair, and Beauty 
+Acne and skin-health journey 
+Pigmentation and dark spots 
+Anti-aging and skin longevity 
+Eczema, psoriasis, and rosacea support 
+Hair care, scalp health, and hair loss support 
+Body acne and keratosis pilaris 
+Intimate wellness 
+Nail health 
+Teeth whitening and oral aesthetics 
+Fragrance personalization 
+Color and cosmetic personalization 
+Men’s grooming 
+Tattoo and piercing aftercare 
+Metabolic and Chronic Health
+Diabetes and prediabetes 
+Weight management and obesity care 
+Cholesterol and heart-health prevention 
+Blood-pressure management 
+Fatty liver and metabolic syndrome 
+Anemia and iron deficiency 
+Vitamin D, B12, and micronutrient optimization 
+Thyroid support 
+Immunity and recurring infections 
+Bone and joint health 
+Arthritis and chronic pain 
+Back and neck pain 
+Migraine and headache care 
+Allergies and asthma 
+Sinus and respiratory wellness 
+Long-COVID and fatigue support 
+Post-surgery or injury recovery 
+Sports recovery and performance 
+Women’s, Men’s, and Reproductive Health 
+PCOS and hormonal imbalance 
+Female fertility and conception support 
+Menopause and perimenopause 
+Pregnancy and postpartum care 
+Sexual wellness 
+Erectile dysfunction and male fertility 
+Adolescent health 
+Pediatric nutrition and immunity 
+Senior care and healthy aging 
+Mental and Neuro Wellbeing 
+Sleep disorders and insomnia 
+Stress, burnout, and anxiety 
+Mood and mental wellness 
+ADHD support 
+Migraine and headache care 
+Eye, Oral, and Sensory Health 
+Eye strain and dry eyes 
+Vision self-monitoring 
+Oral health and gum disease 
+Teeth whitening and oral aesthetics 
+6. Food, Nutrition, and Fitness
+Feature 
+	Details
+	Food logging 
+	Manual entry, barcode scan, photo-based meal logging, restaurant search
+	Nutrition database 
+	Regional foods, packaged foods, recipes, macros, micronutrients
+	
+
+
+
+Feature 
+	Details
+	Meal planning 
+	Personalized meals, recipes, grocery lists, meal-prep guidance
+	Diet preferences 
+	Vegetarian, vegan, Jain, halal, kosher, gluten-free, dairy-free, allergen-aware
+	Calorie and macro tracking 
+	Calories, protein, carbs, fat, fiber, sugar, sodium, hydration
+	Glucose tracking 
+	Manual glucose, CGM integration, meal-response insights
+	Activity tracking 
+	Steps, workouts, cardio, strength, yoga, walking, sleep
+	Wearable integration 
+	Apple Health, Google Fit, Fitbit, Oura, Whoop, Garmin
+	Workout library 
+	Strength, cardio, mobility, yoga, rehab, and sport-specific plans
+	Personalized meal plans 
+	Goal-based meal plans with cultural food options
+	Supplement planner 
+	Evidence-informed supplement education and reminders
+	Sports-nutrition planner 
+	Training goal, body composition, protein and carbohydrate needs
+	Food-allergy manager 
+	Allergen filters, safe alternatives, elimination protocols
+	Corporate wellness 
+	Employee challenges, screenings, coaching, and employer dashboard
+	
+
+
+
+7. Home, Environment, and Lifestyle 
+Feature 
+	Details
+	Indoor-air assessment 
+	Room profile, allergy triggers, humidity, pollution exposure
+	Air-quality recommendations 
+	Purifiers, filters, plants, ventilation, allergy guidance
+	Water-quality assessment 
+	Local water test, filtration recommendation, refill reminders
+	Sleep-environment assessment 
+	Mattress, pillow, lighting, temperature, noise, and habits
+	Home-ergonomics assessment 
+	Desk, chair, screen, posture, and remote-work setup
+	Home-cleaning profile 
+	Allergens, pets, children, surfaces, and cleaning preferences
+	Baby and toddler care 
+	Age-based feeding, sleep, skin, and development guidance
+	Household routines 
+	Shared chores, reminders, family calendar, and caregiver access
+	
+
+
+
+8. Pet Health Module
+Feature 
+	Details
+	Multi-pet profiles 
+	Species, breed, age, weight, microchip, allergies, and medical history
+	Daily care tracker 
+	Food, water, walks, play, grooming, medication, litter, and stool
+	Vaccination manager 
+	Vaccine records, due dates, boosters, and clinic reminders
+	Parasite prevention 
+	Flea, tick, deworming, and heartworm-prevention reminders
+	Weight and body-condition tracking 
+	Weight charts, body-condition score, and feeding plan
+	Symptom and behavior journal 
+	Appetite, energy, vomiting, diarrhea, itching, limping, and mood
+	
+
+
+
+Feature 
+	Details
+	Photo/video upload 
+	Skin, eyes, ears, teeth, wounds, mobility, and behavior
+	AI symptom checker 
+	Urgency level, next steps, and vet escalation
+	Vet directory 
+	Nearby vets, emergency clinics, groomers, trainers, and boarding
+	Tele-veterinary 
+	Video, audio, and chat consultations
+	Health passport 
+	Shareable vaccination and medical-record summary
+	Pet insurance 
+	Policy storage, claim tracking, and reimbursement status
+	Pet-commerce 
+	Food, treats, flea/tick prevention, grooming, toys, and accessories
+	
+
+
+
+9. Plant and Garden Module 
+Feature 
+	Details
+	Plant identification 
+	Photo-based species identification
+	Plant profile 
+	Species, cultivar, pot size, soil, location, and purchase date
+	Care plan 
+	Watering, light, soil, fertilizer, pruning, and repotting
+	Watering reminders 
+	Species-, season-, and soil-based reminders
+	Light measurement 
+	Phone-based light meter and placement recommendations
+	Soil-moisture tracking 
+	Manual or sensor-based moisture input
+	Disease and pest detection 
+	Photo-based issue identification with confidence score
+	Treatment plan 
+	Step-by-step treatment, reminders, and recovery tracking
+	Plant-growth timeline 
+	Photo timeline and before/after comparison
+	Garden planner 
+	Beds, crops, planting dates, companion plants, and harvest goals
+	Weather integration 
+	Temperature, rainfall, humidity, and frost alerts
+	Expert escalation 
+	Horticulturist, plant doctor, or nursery-expert consultation
+	Plant-commerce 
+	Pots, soil, fertilizer, pest control, grow lights, seeds, and tools
+	
+
+
+
+10. Finance, Career, and Learning
+Feature 
+	Details
+	Personal-finance profile 
+	Income, debts, goals, risk profile, and existing investments
+	Budgeting 
+	Income, expenses, savings goals, and spending categories
+	Investment planner 
+	Risk profile, goal-based allocation, and progress tracking
+	Insurance optimizer 
+	Family profile, risks, policies, and coverage-gap analysis
+	Tax planner 
+	Income sources, deductions, investments, and filing checklist
+	Career profile 
+	Skills, experience, goals, and target roles
+	
+
+
+
+Feature 
+	Details
+	Upskilling roadmap 
+	Skill gaps, courses, projects, and mentor support
+	Job-search tracker 
+	Resume, applications, interviews, offers, and follow-ups
+	Resume builder 
+	AI-assisted resume and cover-letter drafting
+	Interview practice 
+	Mock interviews, feedback, and question banks
+	Exam preparation 
+	Diagnostic test, weak areas, study plan, practice sets, and mentor
+	Language learning 
+	Level assessment, adaptive lessons, practice, and progress
+	Parenting support 
+	Child age, behavior challenges, family context, and expert programs
+	Relationship coaching 
+	Communication patterns, goals, exercises, and counselor support
+	
+
+
+
+11. B2B and Niche Modules 
+Module 
+	Features
+	SME financial health
+	Cash-flow dashboard, tax checklist, compliance alerts, credit assessment, working-capital advice
+	SME HR and compliance 
+	Employee records, payroll reminders, statutory compliance, policy templates
+	Restaurant food-cost 
+optimization
+	Menu engineering, procurement, waste tracking, margin analysis
+	Retail store performance 
+	Footfall, inventory, pricing, merchandising, and sales recommendations
+	Fleet maintenance 
+	Vehicle profiles, service history, usage, parts, and maintenance schedules
+	Solar energy optimization 
+	Roof assessment, usage analysis, tariff review, system-size recommendation
+	EV ownership and charging 
+	Vehicle profile, commute analysis, home-wiring assessment, charger plan
+	Cybersecurity for SMEs 
+	Risk assessment, tool bundle, policy templates, and managed support
+	Startup legal-health check 
+	Company stage, contracts, IP, compliance, and lawyer-reviewed document kits
+	Farm advisory 
+	Soil, crop, weather, pest photos, input kits, and agronomist support
+	
+
+
+
+12. AI Assistant and Chat
+Feature 
+	Details
+	Universal AI assistant 
+	One chat interface across all active journeys
+	Domain-aware responses 
+	Skin, nutrition, sleep, PCOS, pets, plants, finance, career, and business
+	Photo and video upload 
+	Users can send images, videos, voice notes, and documents
+	Voice input 
+	Voice-to-text questions and voice-note support
+	Personalized recommendations 
+	Context-aware product, service, habit, and expert recommendations
+	Root-cause explanation 
+	Explains likely patterns with confidence levels
+	Progress analysis 
+	Summarizes trends across photos, diaries, wearables, and labs
+	
+
+
+
+Feature 
+	Details
+	Reminder generation 
+	Creates medication, habit, appointment, and refill reminders
+	Safety triage 
+	Detects red flags and routes users to urgent care
+	Human handoff 
+	Transfers complex cases to coach, dietitian, clinician, vet, or specialist
+	Chat history 
+	Saves conversations, recommendations, and follow-up actions
+	Multilingual support 
+	English, Hindi, and additional target-market languages
+	Privacy mode 
+	Discreet notifications, hidden previews, and sensitive-topic controls
+	
+
+
+
+13. Community and Social Feed 
+Feature 
+	Details
+	Personalized feed 
+	Posts, expert education, success stories, and product updates
+	Create post 
+	Text, photos, videos, polls, product tags, and journey tags
+	Post types 
+	Progress, question, tip, success story, transformation, educational content
+	Reactions 
+	Like, love, helpful, relatable, supportive, celebratory
+	Comments 
+	Threaded comments, mentions, emoji, GIFs, and image comments
+	Shares and saves 
+	External sharing and personal collections
+	Follow system 
+	Follow users, experts, creators, brands, and topics
+	Groups 
+	Public, private, and invite-only groups
+	Topic spaces 
+	Acne, PCOS, sleep, gut health, pets, plants, career, finance
+	Stories 
+	24-hour photo or video updates
+	Live sessions 
+	Expert Q&As, workshops, and community events
+	Creator profiles 
+	Verified experts, creators, coaches, and clinicians
+	Challenges 
+	Health, fitness, pet-care, plant-care, savings, and learning challenges
+	Leaderboards 
+	Optional group and challenge leaderboards
+	Content reporting 
+	Report spam, harassment, misinformation, and unsafe advice
+	Anonymous posting 
+	Identity protection for sensitive topics
+	
+
+
+
+14. Messaging and Expert Chat
+Feature 
+	Details
+	One-to-one chat 
+	User-to-user private messaging
+	Group chat 
+	Community, cohort, family, and team messaging
+	Coach chat 
+	Direct messaging with wellness coach or support specialist
+	Expert consultation chat 
+	Dietitian, clinician, vet, horticulturist, career coach, or tax advisor
+	
+
+
+
+Feature 
+	Details
+	Partner chat 
+	Partner, caregiver, family-member, or business-team messaging
+	Media sharing 
+	Photos, videos, voice notes, documents, PDFs, and links
+	Read receipts 
+	Optional read indicators and typing status
+	Message reactions 
+	Emoji reactions and replies
+	Message editing/deletion 
+	User-controlled editing or deletion
+	Block and report 
+	Block users, restrict messages, and report abuse
+	Privacy controls 
+	Control who can message, invite, or add user to groups
+	Chat moderation 
+	Filter abusive language, spam, scams, and unsafe advice
+	Discreet notifications 
+	Hidden previews and sensitive-topic notification controls
+	Broadcast messages 
+	Admin or expert announcements to selected groups
+	
+
+
+
+15. Expert Marketplace 
+Feature 
+	Details
+	Expert directory
+	Dermatologists, dietitians, therapists, physicians, vets, horticulturists, career coaches, tax advisors
+	Expert profiles 
+	Credentials, specialties, languages, pricing, availability, reviews
+	Search and filters 
+	Specialty, language, price, location, availability, rating
+	Consultation 
+booking
+	Video, audio, chat, and asynchronous consultations
+	Calendar 
+integration
+	Google Calendar, Outlook, and availability sync
+	Payment and 
+refunds
+	Secure checkout, cancellation, refunds, and invoices
+	Consultation notes 
+	Secure expert notes and recommendations
+	Follow-up plans 
+	Post-consultation protocol and reminders
+	Reviews and ratings 
+	Verified consultation reviews
+	Expert onboarding 
+	Credential verification, specialty setup, availability, and payout setup
+	Expert dashboard 
+	Assigned clients, pending reviews, chat queue, and earnings
+	Referral tracking 
+	Expert referral links and conversion analytics
+	
+
+
+
+16. Commerce and Subscriptions
+Feature 
+	Details
+	Product catalogue
+	Skincare, supplements, dental care, pet products, plant-care kits, home devices, eyewear
+	
+
+
+
+Feature 
+	Details
+	Personalized 
+storefront
+	Recommendations based on active journeys and profile
+	Product pages 
+	Ingredients, usage, suitability, reviews, and expert guidance
+	Cart and checkout 
+	Secure payments, coupons, wallets, UPI, cards, and cash on delivery where relevant
+	Subscription plans 
+	Free, Plus, Pro, Family, Business, and Enterprise
+	Auto-refill 
+	Supplement, skincare, pet-food, and consumable refills
+	Order tracking 
+	Order status, delivery updates, returns, and refunds
+	Reviews 
+	Verified-purchase reviews, photo reviews, and video reviews
+	Coupons and loyalty 
+	Discount codes, reward points, referral credits, and loyalty tiers
+	Gift cards 
+	Digital gift cards and gifting
+	Insurance integration 
+	Policy storage, claims, and reimbursement tracking
+	B2B billing 
+	Corporate plans, invoicing, employee seats, and usage-based billing
+	
+
+
+
+17. Referral and Loyalty 
+Feature 
+	Details
+	Unique referral link 
+	Personal referral code and shareable link
+	Referral dashboard 
+	Invited friends, conversion status, and rewards
+	Referral rewards 
+	Credits, discounts, free months, or product rewards
+	Family referrals 
+	Household and caregiver invitations
+	Expert referrals 
+	Expert-specific referral links
+	Loyalty points 
+	Points for purchases, reviews, referrals, and consistency
+	Tiered rewards 
+	Bronze, silver, gold, and platinum membership tiers
+	Campaign management 
+	Seasonal referral campaigns and limited-time rewards
+	
+
+
+
+18. Notifications and Reminders
+Feature 
+	Details
+	Push notifications 
+	Web push and mobile push via PWA
+	Email notifications 
+	Welcome, journey updates, reminders, receipts, and expert messages
+	SMS reminders 
+	Critical medication, appointment, and vaccination reminders
+	In-app notifications 
+	Real-time updates and activity feed
+	Smart reminders 
+	AI-adjusted timing based on user behavior
+	Reminder categories 
+	Medication, appointment, water, exercise, journaling, plant watering, pet care
+	
+
+
+
+Feature 
+	Details
+	Quiet hours 
+	Do-not-disturb and notification scheduling
+	Notification preferences 
+	Per-journey and per-channel controls
+	Escalation alerts 
+	Urgent clinical, safety, or emergency notifications
+	
+
+
+
+19. Admin Console 
+Feature 
+	Details
+	User management 
+	Search, view, suspend, delete, and impersonate users with audit trail
+	Tenant management 
+	Family, business, clinic, and partner workspaces
+	Subscription management 
+	Plans, trials, upgrades, downgrades, cancellations, and billing overrides
+	Journey management 
+	Create, edit, publish, and retire journey templates
+	Intake builder 
+	Drag-and-drop questionnaire and logic builder
+	Protocol builder 
+	Create care plans, product bundles, and expert pathways
+	Content management 
+	Articles, videos, courses, landing pages, and educational content
+	Expert management 
+	Onboarding, verification, availability, payouts, and performance
+	Product management 
+	Catalogue, inventory, pricing, bundles, and recommendations
+	Order management 
+	Orders, refunds, returns, invoices, and fulfillment
+	Community management 
+	Groups, posts, comments, reports, and moderation queue
+	AI management 
+	Model configuration, prompt templates, usage limits, and safety rules
+	Feature flags 
+	Enable or disable features per user, tenant, or cohort
+	Analytics dashboard 
+	Users, retention, churn, revenue, conversion, engagement, and AI usage
+	Compliance dashboard 
+	Consent, data requests, adverse events, claims, and audit logs
+	Support desk 
+	Tickets, chat escalation, refunds, and user issues
+	
+
+
+
+20. Analytics and Reporting
+Dashboard 
+	Metrics
+	Growth 
+	Sign-ups, activation, referrals, traffic sources, and conversion
+	Engagement 
+	Daily active users, session duration, journey completion, streaks
+	Retention 
+	Day 7/30/90 retention, churn, renewal, and reactivation
+	Health outcomes 
+	Symptom improvement, lab trends, adherence, and goal completion
+	Commerce 
+	Revenue, average order value, repeat purchase, refund rate, and subscription MRR
+	AI usage 
+	Chat volume, image analysis, escalation rate, safety events, and model performance
+	Expert performance 
+	Consultations, response time, ratings, retention, and revenue
+	
+
+
+
+Dashboard 
+	Metrics
+	Community 
+	Posts, comments, groups, live sessions, and moderation volume
+	B2B 
+	Employer accounts, employee engagement, wellness outcomes, and renewal risk
+	Financial 
+	MRR, ARR, gross margin, CAC, LTV, churn, and unit economics
+	
+
+
+
+21. Integrations 
+Category 
+	Integrations
+	Wearables 
+	Apple Health, Google Fit, Fitbit, Oura, Whoop, Garmin
+	Payments 
+	Stripe, Razorpay, PayPal, UPI, cards, wallets
+	Communication 
+	Twilio, WhatsApp Business, SendGrid, Firebase Cloud Messaging
+	Calendar 
+	Google Calendar, Outlook, Apple Calendar
+	Cloud storage 
+	AWS S3, Google Cloud Storage, Azure Blob
+	AI 
+	OpenAI, Anthropic, Google Gemini, custom vision models
+	Labs and diagnostics 
+	Lab partners, imaging partners, home-testing providers
+	Telehealth 
+	Video SDK, EHR, pharmacy, and clinic systems
+	E-commerce 
+	Shopify, WooCommerce, logistics partners
+	Analytics 
+	Mixpanel, Amplitude, Google Analytics, PostHog
+	CRM 
+	HubSpot, Salesforce, Zoho
+	B2B systems 
+	ERP, HRMS, POS, fleet, solar, and accounting tools
+	
+
+
+
+22. Trust, Safety, and Compliance
+Area 
+	Requirement
+	Authentication 
+	MFA, session management, device management, and recovery
+	Authorization 
+	Role-based access control and resource-level permissions
+	Data encryption 
+	Encryption at rest and in transit
+	Sensitive data 
+	Separate health, sexual-wellness, mental-health, and financial-data stores
+	Consent 
+	Granular consent for photos, AI, marketing, partner sharing, and research
+	Data rights 
+	Export, correction, deletion, and retention controls
+	Audit logs 
+	Immutable logs for data access, clinical changes, and admin actions
+	Moderation 
+	Automated filtering plus human review
+	Claims review 
+	No unsupported medical, financial, or product claims
+	Crisis escalation 
+	Mental-health, medical, pet-emergency, and abuse-safety pathways
+	Adverse events 
+	Side-effect, product-reaction, and complaint reporting
+	
+
+
+
+Area 
+	Requirement
+	Regulatory 
+readiness
+	Telehealth, medical-device, lab-testing, insurance, financial-advice, and AI compliance by market

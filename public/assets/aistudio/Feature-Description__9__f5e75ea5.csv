@@ -1,0 +1,7 @@
+"Feature","Description"
+"Profile engine","Classifies users into actionable profiles such as Barrier-Stressed, Sensitive & Reactive, Pigmentation-Prone, or Scalp & Hair Repair"
+"Concern scoring","Scores hydration, redness, texture, pigmentation, acne tendency, scalp health, and hair strength"
+"Trigger detection","Identifies patterns between symptoms, products, weather, sleep, stress, cycle, and routine changes"
+"Risk flagging","Flags potential adverse reactions, incompatible routines, or symptoms needing clinician review"
+"Profile evolution","Updates the user profile as new diaries, photos, and outcomes are added"
+"Segment-based content","Shows relevant education, routines, product recommendations, and community spaces"

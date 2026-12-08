@@ -1,0 +1,6 @@
+{
+  "name": "Solaia",
+  "description": "Integrated skin, scalp, and hair care platform connecting intake, routines, progress tracking, personalized products, coach support, and community.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
